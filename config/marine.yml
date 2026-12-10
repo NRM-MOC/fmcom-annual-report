@@ -19,7 +19,7 @@ raw_data:
     - file: Hg_Marin_261001_version 2.xlsm
     - file: MKL_Mall_Dioxins_Marin_2025.xlsm
     - file: BFRs_Marin_261014TC.xlsm
-    - file: PFASs_Marin_2026_fin.xlsm
+    - file: PFASs_Marin_2026_fin_updated.xlsm
     - file: PAHs_Marin_2025_IVL.xlsm
     - file: SI_Marin_260930.xlsm
       negative_for_nondetect: false   # isotope values (d13C) are legitimately negative
