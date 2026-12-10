@@ -1,15 +1,15 @@
 Group,Substances,Fish ,Mussels ,Target
 ,,(ug/kg ww),(ug/kg dw),
-Metals,Cadmium,160,,QS$_{\text{biota sec pois}}$
+Metals,Cadmium,160,160 ww,QS$_{\text{biota sec pois}}$
 Metals,Lead,200,1000,QS$_{\text{biota hh}}$
 Metals,Mercury,20,,EQS$_{\text{biota}}$ (QS$_{\text{biota sec pois}}$)
-PAHs,Fluoranthene,,110,EAC
+PAHs,Fluoranthene,,30 ww,EQS$_{\text{biota}}$ (QS$_{\text{biota hh food}}$)
 PAHs,Anthracene,,290,EAC
 PAHs,Napthalene,,340,EAC
 PAHs,Phenantrene,,1700,EAC
 PAHs,Pyrene,,100,EAC
 PAHs,Benzo(a)anthracene,,80,EAC
-PAHs,Benzo(a)pyrene,,600,EAC
+PAHs,Benzo(a)pyrene,,5 ww,EQS$_{\text{biota}}$ (QS$_{\text{biota hh food}}$)
 PAHs,Benzo(ghi)pyrelene,,110,EAC
 Pesticides,"DDE (p,p´)",5,,EAC
 Pesticides,Sum(HCH) (incl. lindane),2.6,,IVL

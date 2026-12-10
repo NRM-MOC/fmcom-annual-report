@@ -17,7 +17,7 @@ Ludvig Palmheden
 
 ##### Chlorinated pesticides, polychlorinated biphenyls and brominated flame retardants
 Swedish Food Agency:
-Tatiana Cantillana (project leader), Linda Amdahl (chemist)
+Tatiana Cantillana (project leader), Mikaela Brown and Johan Håkansson (chemist)
 
 ##### Per and polyflouroalkyl substances (PFAS)
 Swedish University of Agricultural Sciences (SLU):
@@ -25,11 +25,11 @@ Lutz Ahrens (project leader), Marija Lukaric (research engineer)
 
 ##### Trace metals
 Stockholm University:
-Sofi Jonsson (project leader), Pär Hjelmquist and Frida Edberg (chemist)
+Sofi Jonsson (project leader), Pär Hjelmquist and Anna Hägglund (chemist)
 
 ##### Stable isotopes
 Stockholm University:
-Sofi Jonsson (project leader), Pär Hjelmquist (chemist)
+Sofi Jonsson (project leader), Pär Hjelmquist and Anna Hägglund (chemist)
 
 ##### PCDD/F and dl-PCBs
 Umeå University: Peter Haglund (project leader and chemist)
