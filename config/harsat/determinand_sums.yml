@@ -22,7 +22,7 @@ TEQ: {combine: [TEQDLP, TEQDF]}
 
 # PFAS-25 (PFOA equivalents): the seven PFAS that make up >99% of the sum
 PFAS25:
-  weights: {PFOS: 2, PFOA: 1, PFNA: 10, PFDA: 7, PFUNDA: 4, PFDODA: 3, PFTRDA: 1.35}
+  weights: {PFOS: 2, PFOA: 1, PFNA: 10, PFDA: 7, PFUNDA: 4, PFDODA: 3, PFTRDA: 1.65}
 
 # BDE-28 is not included: it has not been analysed most years, and HARSAT
 # drops a sum when any of its determinands is missing, which would remove
